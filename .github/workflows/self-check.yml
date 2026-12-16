@@ -14,12 +14,12 @@ jobs:
       fail-fast: false
       matrix:
         eidolon:
-          - { repo: Rynaro/ATLAS,        tag: v1.0.3 }
+          - { repo: Rynaro/Locke,        tag: v1.0.3 }
           - { repo: Rynaro/SPECTRA,      tag: v4.2.8 }
           - { repo: Rynaro/APIVR-Delta,  tag: v3.0.3 }
-          - { repo: Rynaro/IDG,          tag: v1.1.3 }
-          - { repo: Rynaro/VIGIL,        tag: v1.0.1 }
-          - { repo: Rynaro/FORGE,        tag: v1.1.1 }
+          - { repo: Rynaro/Orran,        tag: v1.1.3 }
+          - { repo: Rynaro/Nashu,        tag: v1.0.1 }
+          - { repo: Rynaro/Ignis,        tag: v1.1.1 }
     steps:
       - uses: actions/checkout@v4
 

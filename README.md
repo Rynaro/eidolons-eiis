@@ -2,8 +2,8 @@
 
 EIIS is the install contract every Eidolon repository satisfies. It is a
 plain-text standard plus a standalone bash conformance checker. The Eidolons
-nexus (`Rynaro/eidolons`) and every shipped Eidolon (ATLAS, SPECTRA, APIVR-Δ,
-IDG, FORGE, VIGIL) all consume this contract.
+nexus (`Rynaro/eidolons`) and every shipped Eidolon (Locke, SPECTRA, APIVR-Δ,
+Orran, Ignis, Nashu) all consume this contract.
 
 - **Latest stable:** [EIIS v3.1](spec/eiis-3.1.md) (also reachable as
   [`SPEC.md`](SPEC.md), the symlink to the latest stable spec).
@@ -119,7 +119,7 @@ contract. See [§4.6 of the spec](spec/eiis-1.3.md#46--ecl-composition-v12).
              │ satisfied by                │ emitted by
              ▼                             ▼
 ┌──────────────────────────────────────────────────────────┐
-│  Eidolon repos  (Rynaro/{ATLAS, SPECTRA, APIVR-Δ, …})   │
+│  Eidolon repos  (Rynaro/{Locke, SPECTRA, APIVR-Δ, …})   │
 │  Layer 2 — each install.sh satisfies EIIS §2;            │
 │  each emitter satisfies ECL when ECL_VERSION is present. │
 └────────────────────────────┬─────────────────────────────┘

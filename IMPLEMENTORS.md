@@ -35,12 +35,12 @@ Where `<status>` is one of:
 > `Rynaro/eidolons/docs/specs/eiis-bootstrap/SPEC.md` §T.5 for the
 > migration plan.
 
-- [Rynaro/ATLAS](https://github.com/Rynaro/ATLAS) — v1.0.3 — EIIS_VERSION 1.0 — pending d-6
+- [Rynaro/ATLAS](https://github.com/Rynaro/Locke) — v1.0.3 — EIIS_VERSION 1.0 — pending d-6
 - [Rynaro/SPECTRA](https://github.com/Rynaro/SPECTRA) — v4.2.8 — EIIS_VERSION 1.0 — pending d-6
 - [Rynaro/APIVR-Delta](https://github.com/Rynaro/APIVR-Delta) — v3.0.3 — EIIS_VERSION 1.0 — pending d-6
-- [Rynaro/IDG](https://github.com/Rynaro/IDG) — v1.1.3 — EIIS_VERSION 1.0 — pending d-6
-- [Rynaro/VIGIL](https://github.com/Rynaro/VIGIL) — v1.0.1 — EIIS_VERSION 1.0 — pending d-6
-- [Rynaro/FORGE](https://github.com/Rynaro/FORGE) — v1.1.1 — EIIS_VERSION 1.0 — pending d-1, d-3, d-4, d-6
+- [Rynaro/IDG](https://github.com/Rynaro/Orran) — v1.1.3 — EIIS_VERSION 1.0 — pending d-6
+- [Rynaro/VIGIL](https://github.com/Rynaro/Nashu) — v1.0.1 — EIIS_VERSION 1.0 — pending d-6
+- [Rynaro/FORGE](https://github.com/Rynaro/Ignis) — v1.1.1 — EIIS_VERSION 1.0 — pending d-1, d-3, d-4, d-6
 
 ## Third-party implementors
 

@@ -13,8 +13,8 @@ EIIS. This document explains how the two repos relate.
              │ satisfied by
              ▼
 ┌──────────────────────────┐
-│  Layer 2: Eidolon repos  │  Six shipped: ATLAS, SPECTRA, APIVR-Δ,
-│  (Rynaro/{ATLAS,…})      │  IDG, FORGE, VIGIL. Each ships an
+│  Layer 2: Eidolon repos  │  Six shipped: Locke, SPECTRA, APIVR-Δ,
+│  (Rynaro/{Locke,…})      │  Orran, Ignis, Nashu. Each ships an
 │                          │  install.sh that satisfies §2 + a
 │                          │  manifest schema honoring §3.
 └────────────┬─────────────┘
